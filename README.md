@@ -10,7 +10,7 @@ Everything here comes from things I've built or figured out along the way, inclu
 
 | If you're... | Start with |
 |---|---|
-| Job hunting | [LinkedIn playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook) · [Resume audit](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit) |
+| Job hunting | [LinkedIn playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook) · [Resume audit](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit) · [Automate your job search](https://github.com/Lily-Tewolde/automate-your-job-search) |
 | Becoming more technical | [How to become more technical](https://github.com/Lily-Tewolde/how-to-become-more-technical), 13 short lessons from your first PR to evals |
 | Getting organized | [Organize your Desktop](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer) · [Sort a messy image folder](https://github.com/Lily-Tewolde/ai-guides/tree/main/03-image-organizer) |
 | Want all my guides | [AI guides](https://github.com/Lily-Tewolde/ai-guides) |
@@ -25,6 +25,7 @@ Everything here comes from things I've built or figured out along the way, inclu
 
 - [The 5-Step LinkedIn Playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook): get found by recruiters, with a Claude prompt for each step
 - [How to audit and tailor your resume with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit): tailor your resume to a job post and check it before it goes out
+- [Automate your job search with Claude](https://github.com/Lily-Tewolde/automate-your-job-search): find roles that fit, fill applications, track replies and draft thank-you emails
 - [How to organize your Desktop with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer): 5 to 8 folders and a rulebook that keeps it tidy
 - [How to organize a messy image folder with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/03-image-organizer): Claude looks at every image, asks how you want them grouped, then sorts
 
