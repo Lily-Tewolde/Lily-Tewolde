@@ -42,9 +42,9 @@ Everything here comes from things I've built or figured out along the way, inclu
 
 What I'm loving right now. I swap these out whenever I find something new.
 
-- **[Learn Arduino](https://learn-arduino-red.vercel.app):** Wire up LEDs, sensors and motors on a 3D Arduino, then run the code and watch it work.
-- **[TextMatchCut](https://textmatchcut.app):** Free text match cut videos, where one word stays put while newspaper clippings flip behind it.
-- **[Realtime Colors](https://www.realtimecolors.com):** Try a color palette and fonts on a real website before you commit to them.
+- **[GeoPeaks](https://play.geopeaks.com):** A 3D skiing game on a globe. Pick a mountain and ski it right in your browser.
+- **[World Monitor](https://worldmonitor.app):** A live map of conflicts, shipping, flights and markets around the world. Free and open source.
+- **[Spark to Wheels](https://spark-to-wheels.vercel.app):** Learn how a car works in animated 3D, from the ignition spark to the brakes.
 
 [Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet) · [Suggest a find](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/issues/new)
 
