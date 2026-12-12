@@ -38,15 +38,15 @@ Everything here comes from things I've built or figured out along the way, inclu
 [All TILs →](https://github.com/Lily-Tewolde/today-i-learned)
 -->
 
-### 🧰 Tools I use
+### ✨ Favorite finds of the week
 
-My top picks for running product work:
+What I'm loving right now. I swap these out whenever I find something new.
 
-- **Asana:** Love her, she's never let me down. Affordable, easy to use, and ideal for running sprints.
-- **Linear:** The more sophisticated older sister of Asana. Really fast and easy to connect to GitHub.
-- **PostHog:** The cooler older sibling of Google Analytics. Cute, packed with analytics features, and free to start.
+- **[GeoPeaks](https://play.geopeaks.com):** A 3D skiing game on a globe. Pick a mountain and ski it right in your browser.
+- **[World Monitor](https://worldmonitor.app):** A live map of conflicts, shipping, flights and markets around the world. Free and open source.
+- **[Spark to Wheels](https://spark-to-wheels.vercel.app):** Learn how a car works in animated 3D, from the ignition spark to the brakes.
 
-[Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/blob/main/categories/build-apps.md)
+[Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet) · [Suggest a find](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/issues/new)
 
 ### 💌 Find me
 
