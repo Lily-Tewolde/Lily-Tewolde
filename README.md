@@ -46,7 +46,7 @@ What I'm loving right now. I swap these out whenever I find something new.
 - **[TextMatchCut](https://textmatchcut.app):** Free text match cut videos, where one word stays put while newspaper clippings flip behind it.
 - **[Realtime Colors](https://www.realtimecolors.com):** Try a color palette and fonts on a real website before you commit to them.
 
-[Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet)
+[Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet) · [Suggest a find](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/issues/new)
 
 ### 💌 Find me
 
