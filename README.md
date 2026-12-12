@@ -46,7 +46,7 @@ My top picks for running product work:
 - **Linear:** The more sophisticated older sister of Asana. Really fast and easy to connect to GitHub.
 - **PostHog:** The cooler older sibling of Google Analytics. Cute, packed with analytics features, and free to start.
 
-[Full list →](https://github.com/Lily-Tewolde/awesome-ai-tools)
+[Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/blob/main/categories/build-apps.md)
 
 ### 💌 Find me
 
