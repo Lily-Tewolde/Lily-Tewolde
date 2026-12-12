@@ -38,15 +38,15 @@ Everything here comes from things I've built or figured out along the way, inclu
 [All TILs →](https://github.com/Lily-Tewolde/today-i-learned)
 -->
 
-### 🧰 Tools I use
+### ✨ Favorite finds of the week
 
-My top picks for running product work:
+What I'm loving right now. I swap these out whenever I find something new.
 
-- **Asana:** Love her, she's never let me down. Affordable, easy to use, and ideal for running sprints.
-- **Linear:** The more sophisticated older sister of Asana. Really fast and easy to connect to GitHub.
-- **PostHog:** The cooler older sibling of Google Analytics. Cute, packed with analytics features, and free to start.
+- **[Learn Arduino](https://learn-arduino-red.vercel.app):** Wire up LEDs, sensors and motors on a 3D Arduino, then run the code and watch it work.
+- **[TextMatchCut](https://textmatchcut.app):** Free text match cut videos, where one word stays put while newspaper clippings flip behind it.
+- **[Realtime Colors](https://www.realtimecolors.com):** Try a color palette and fonts on a real website before you commit to them.
 
-[Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet/blob/main/categories/build-apps.md)
+[Full list →](https://github.com/Lily-Tewolde/things-i-love-on-the-internet)
 
 ### 💌 Find me
 
