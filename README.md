@@ -26,7 +26,7 @@ Everything here comes from things I've built or figured out along the way, inclu
 - [The 5-Step LinkedIn Playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook): get found by recruiters, with a Claude prompt for each step
 - [How to audit and tailor your resume with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit): tailor your resume to a job post and check it before it goes out
 - [Automate your job search with Claude](https://github.com/Lily-Tewolde/automate-your-job-search): find roles that fit, fill applications, track replies and draft thank-you emails
-- [How to organize your Desktop with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer): 5 to 8 folders and a rulebook that keeps it tidy
+- [How to organize your Desktop with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer): 5 to 8 folders, a rulebook that keeps it tidy, and your Downloads sorted too
 - [How to organize a messy image folder with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/03-image-organizer): Claude looks at every image, asks how you want them grouped, then sorts
 
 [All guides →](https://github.com/Lily-Tewolde/ai-guides) · [Suggest a guide](https://github.com/Lily-Tewolde/ai-guides/issues/new?template=suggest-a-guide.yml)
