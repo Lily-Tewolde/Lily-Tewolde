@@ -12,6 +12,7 @@ Everything here comes from things I've built or figured out along the way, inclu
 |---|---|
 | Job hunting | [LinkedIn playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook) · [Resume audit](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit) · [Automate your job search](https://github.com/Lily-Tewolde/automate-your-job-search) |
 | Becoming more technical | [How to become more technical](https://github.com/Lily-Tewolde/how-to-become-more-technical), 13 short lessons, from how software works to red teaming · [How to build an MCP](https://github.com/Lily-Tewolde/how-to-become-more-technical/tree/main/extras/build-your-first-mcp) |
+| Learning product management | [Product management fundamentals](https://github.com/Lily-Tewolde/product-management-fundamentals), starting with stakeholder management |
 | Getting organized | [Organize your Desktop](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer) · [Sort a messy image folder](https://github.com/Lily-Tewolde/ai-guides/tree/main/03-image-organizer) |
 | Want all my guides | [AI guides](https://github.com/Lily-Tewolde/ai-guides) |
 | Building with Claude | [My Claude skills](https://github.com/Lily-Tewolde/claude-skills), adapted and credited |
