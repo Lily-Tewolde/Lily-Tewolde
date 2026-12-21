@@ -12,7 +12,7 @@ Everything here comes from things I've built or figured out along the way, inclu
 |---|---|
 | Job hunting | [LinkedIn playbook](https://github.com/Lily-Tewolde/ai-guides/tree/main/02-linkedin-playbook) · [Resume audit](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit) |
 | Becoming more technical | [How to become more technical](https://github.com/Lily-Tewolde/how-to-become-more-technical), 13 short lessons from your first PR to evals |
-| Getting organized | [Organize your Desktop](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer) · [Sort a messy image folder](https://github.com/Lily-Tewolde/ai-guides/tree/main/03-image-organizer) |
+| Getting organized | [Organize your Desktop](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer) · [Sort a messy image folder](https://github.com/Lily-Tewolde/ai-guides/tree/main/03-image-organizer) · [Plan your week](https://github.com/Lily-Tewolde/ai-guides/tree/main/05-plan-my-week) · [Reset your Mac](https://github.com/Lily-Tewolde/ai-guides/tree/main/06-mac-digital-reset) |
 | Want all my guides | [AI guides](https://github.com/Lily-Tewolde/ai-guides) |
 | Building with Claude | [My Claude skills](https://github.com/Lily-Tewolde/claude-skills), adapted and credited |
 | Looking for tools | [My awesome list](https://github.com/Lily-Tewolde/awesome-ai-tools) of tools for building apps and running product work |
@@ -27,6 +27,8 @@ Everything here comes from things I've built or figured out along the way, inclu
 - [How to audit and tailor your resume with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/04-resume-audit): tailor your resume to a job post and check it before it goes out
 - [How to organize your Desktop with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/01-desktop-organizer): 5 to 8 folders and a rulebook that keeps it tidy
 - [How to organize a messy image folder with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/03-image-organizer): Claude looks at every image, asks how you want them grouped, then sorts
+- [How to plan your week with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/05-plan-my-week): brain dump everything, then Claude puts it on your calendar and reminders
+- [How to do a digital reset of your Mac with Claude](https://github.com/Lily-Tewolde/ai-guides/tree/main/06-mac-digital-reset): clear the junk safely, sort your Desktop and pack big old files for a hard drive
 
 [All guides →](https://github.com/Lily-Tewolde/ai-guides) · [Suggest a guide](https://github.com/Lily-Tewolde/ai-guides/issues/new?template=suggest-a-guide.yml)
 
